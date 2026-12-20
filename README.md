@@ -32,7 +32,7 @@ Caso queira executar o projeto usando Python:
 
 ``` bash
 pip install -r requirements.txt
-python Quadro_beta_1.0.py
+python Quadro_beta_1.0.1.py
 ```
 
 ## Tecnologias
